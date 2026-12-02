@@ -1,22 +1,22 @@
 class Rustcode < Formula
     desc "RustCode orchestrator CLI (rc) and standalone terminal harness (rustcode)"
     homepage "https://rustcode.lhagfoss.com"
-    url "https://github.com/lhagfoss/rustcode/releases/download/v1.59.0/rc-macos-aarch64.tar.gz"
-    sha256 "cd54219f1063eddad67b515fdb0faefde00ad1a4d5ffc6d79e308a396148b0a8"
+    url "https://github.com/lhagfoss/rustcode/releases/download/v1.60.0/rc-macos-aarch64.tar.gz"
+    sha256 "2694a94848393bd0bc45c7b9e3c9b4d3a20e629f9b8ac243b49e64cc2d7d906b"
     depends_on arch: :arm64
 
-    version "1.59.0"
+    version "1.60.0"
 
     resource "harness" do
-        url "https://github.com/lhagfoss/rustcode/releases/download/v1.59.0/rustcode-macos-aarch64.tar.gz"
-        sha256 "95da135fc9bc1ba96bd8eda2e1b94b850f44ecbcf5d0defdc6a7e4ded6e446b0"
+        url "https://github.com/lhagfoss/rustcode/releases/download/v1.60.0/rustcode-macos-aarch64.tar.gz"
+        sha256 "7f9a71eb03609e62161a984db71f00480f81f63ed38dd3c174e74939abbca453"
     end
 
     # The web app a hub serves, found by the engine in
     # share/rustcode/web beside its bin/.
     resource "web" do
-        url "https://github.com/lhagfoss/rustcode/releases/download/v1.59.0/rustcode-web.tar.gz"
-        sha256 "f784f3a010de5213e9b1763fdc8c7bf5a240404bf212a24b7cd5c4a50d824196"
+        url "https://github.com/lhagfoss/rustcode/releases/download/v1.60.0/rustcode-web.tar.gz"
+        sha256 "52bcbd38733ac7a5b8d1a82e5173e9cdc092fb89a1610e29c97a87a4dc0505c4"
     end
 
     def install
