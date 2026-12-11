@@ -1,13 +1,11 @@
 # LHagfoss Homebrew Tap
 
-Install Fagbrev MCP on supported macOS Apple Silicon or Linux x86_64 systems:
+Install fagbrev on macOS (Apple Silicon) or Linux:
 
 ```bash
 brew tap LHagfoss/tap
-brew install fagbrev-mcp
+brew install fagbrev
 ```
 
-To check for a newer Fagbrev MCP release, run the
-`Update Fagbrev MCP formula` workflow manually in GitHub Actions. It reads
-the latest public release, reads the checksums from `SHA256SUMS`, and
-attempts to open a pull request when the formula changes.
+After a release, run the `Update fagbrev formula` workflow. It commits the new
+version and checksums.

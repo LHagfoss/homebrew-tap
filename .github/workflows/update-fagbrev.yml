@@ -1,0 +1,23 @@
+name: Update fagbrev formula
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update the formula to the latest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title=$(scripts/update-fagbrev.sh)
+          if git diff --quiet; then echo "Already at $title"; exit; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update $title"
+          git push
