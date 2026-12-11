@@ -20,8 +20,10 @@ class Fagbrev < Formula
 
   on_macos do
     depends_on arch: :arm64
-    url "$base/fagbrev-macos-aarch64.tar.gz"
-    sha256 "$mac"
+    on_arm do
+      url "$base/fagbrev-macos-aarch64.tar.gz"
+      sha256 "$mac"
+    end
   end
 
   on_linux do

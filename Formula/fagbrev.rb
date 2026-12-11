@@ -5,8 +5,10 @@ class Fagbrev < Formula
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/LHagfoss/fagbrev-cli/releases/download/v0.2.0/fagbrev-macos-aarch64.tar.gz"
-    sha256 "afbba58d2bccf97fdd5324537bd75797226d8dcd3fba42e4bc64ed68dc2195c1"
+    on_arm do
+      url "https://github.com/LHagfoss/fagbrev-cli/releases/download/v0.2.0/fagbrev-macos-aarch64.tar.gz"
+      sha256 "afbba58d2bccf97fdd5324537bd75797226d8dcd3fba42e4bc64ed68dc2195c1"
+    end
   end
 
   on_linux do
