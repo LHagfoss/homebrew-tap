@@ -1,24 +1,24 @@
 class Fagbrev < Formula
   desc "Read and write your Fagbrev.io apprenticeship from the terminal"
   homepage "https://github.com/LHagfoss/fagbrev-cli"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/LHagfoss/fagbrev-cli/releases/download/v0.2.0/fagbrev-macos-aarch64.tar.gz"
-      sha256 "afbba58d2bccf97fdd5324537bd75797226d8dcd3fba42e4bc64ed68dc2195c1"
+      url "https://github.com/LHagfoss/fagbrev-cli/releases/download/v0.3.0/fagbrev-macos-aarch64.tar.gz"
+      sha256 "8150910e88dd11bc8ed2f03a24e1ca9edc7f9c0ceb48710ac7d9005f05c62b03"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/LHagfoss/fagbrev-cli/releases/download/v0.2.0/fagbrev-linux-aarch64.tar.gz"
-      sha256 "5c89fc11f8dfa6bb23de752ede6c5b0e6715f927ad97fa909d33d77fa1391c8e"
+      url "https://github.com/LHagfoss/fagbrev-cli/releases/download/v0.3.0/fagbrev-linux-aarch64.tar.gz"
+      sha256 "f44ef6b2fff61459708d64b90f9c29c8341f54f6757dc50966d4a43c0504a47e"
     end
     on_intel do
-      url "https://github.com/LHagfoss/fagbrev-cli/releases/download/v0.2.0/fagbrev-linux-x86_64.tar.gz"
-      sha256 "b3d1fac9a4b06c60c1c9c958a1f1c0688151ace3ae0807abc0eedcf0260f6a0f"
+      url "https://github.com/LHagfoss/fagbrev-cli/releases/download/v0.3.0/fagbrev-linux-x86_64.tar.gz"
+      sha256 "adeebcd62d88f6ff999be71f760adcdfe08624e3566a6a7b41a1534d2052732d"
     end
   end
 
