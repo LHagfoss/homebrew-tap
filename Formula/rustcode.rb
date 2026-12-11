@@ -1,29 +1,29 @@
 class Rustcode < Formula
-    desc "RustCode orchestrator CLI (rc) and standalone terminal harness (rustcode)"
+    desc "rc, the command line of the RustCode app"
     homepage "https://rustcode.lhagfoss.com"
-    url "https://github.com/lhagfoss/rustcode/releases/download/v1.70.0/rc-macos-aarch64.tar.gz"
-    sha256 "209301099bad3751013ecf773040e7b56eba70ad37fd48615bc0e0a14131bd8e"
+    url "https://github.com/lhagfoss/rustcode/releases/download/v1.71.0/rc-macos-aarch64.tar.gz"
+    sha256 "0b2d27d3855db8e1116fe576acaf0bf92e0e1f43622003266441168af6f898e8"
     depends_on arch: :arm64
 
-    version "1.70.0"
-
-    resource "harness" do
-        url "https://github.com/lhagfoss/rustcode/releases/download/v1.70.0/rustcode-macos-aarch64.tar.gz"
-        sha256 "de6498660428ec399e58bba2d4688d0f71229f67fceb21913b4c8cacf2ac4740"
-    end
+    version "1.71.0"
 
     # The web app a hub serves, found by the engine in
     # share/rustcode/web beside its bin/.
     resource "web" do
-        url "https://github.com/lhagfoss/rustcode/releases/download/v1.70.0/rustcode-web.tar.gz"
-        sha256 "f27d42cc461fb22c1d618c88db5cd6e44bf42bab7f257c92a7bd656b97b21ac2"
+        url "https://github.com/lhagfoss/rustcode/releases/download/v1.71.0/rustcode-web.tar.gz"
+        sha256 "c842535580d6b698d31ff5854623948a247363ab96b6b198f9b81a6df4697b45"
     end
 
     def install
         bin.install "rc-macos-aarch64" => "rc"
-        resource("harness").stage do
-            bin.install "rustcode-macos-aarch64" => "rustcode"
-        end
         (pkgshare/"web").install resource("web")
+    end
+
+    def caveats
+        <<~CAVEATS
+            This formula installs rc, the command line of the RustCode app.
+            The standalone rustcode terminal harness is its own formula:
+              brew install lhagfoss/tap/rustcode-cli
+        CAVEATS
     end
 end
