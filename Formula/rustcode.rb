@@ -1,17 +1,17 @@
 class Rustcode < Formula
     desc "rc, the command line of the RustCode app"
     homepage "https://rustcode.lhagfoss.com"
-    url "https://github.com/lhagfoss/rustcode/releases/download/v1.71.1/rc-macos-aarch64.tar.gz"
-    sha256 "819994aa8ed4b37ff48e16e6f9049c21b17ecad8d531cc67a4ad12b1f69bc989"
+    url "https://github.com/lhagfoss/rustcode/releases/download/v1.71.2/rc-macos-aarch64.tar.gz"
+    sha256 "ffa41ffdc54ab3ff290826ca795d21bdc34f0f9b84189c861b682082c70967c8"
     depends_on arch: :arm64
 
-    version "1.71.1"
+    version "1.71.2"
 
     # The web app a hub serves, found by the engine in
     # share/rustcode/web beside its bin/.
     resource "web" do
-        url "https://github.com/lhagfoss/rustcode/releases/download/v1.71.1/rustcode-web.tar.gz"
-        sha256 "5f1b38f82d01ac94ccf6727654a60b0f1cdb6152dd5032695161982acafcc1ab"
+        url "https://github.com/lhagfoss/rustcode/releases/download/v1.71.2/rustcode-web.tar.gz"
+        sha256 "cff2e04bd1107d68efdb2d39b3e23da5d95217441aecc6aa3f82590472978678"
     end
 
     def install

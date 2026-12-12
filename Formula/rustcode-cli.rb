@@ -1,11 +1,11 @@
 class RustcodeCli < Formula
     desc "Standalone terminal coding agent (rustcode)"
     homepage "https://rustcode.lhagfoss.com"
-    url "https://github.com/lhagfoss/rustcode/releases/download/v1.71.1/rustcode-macos-aarch64.tar.gz"
-    sha256 "68b337bdc4c61ab613bd19c564ede767f7d4decfbdd03144839dc01af8a99d4e"
+    url "https://github.com/lhagfoss/rustcode/releases/download/v1.71.2/rustcode-macos-aarch64.tar.gz"
+    sha256 "1bc940116e39bb99c78f22066887f961c1bc82fbd41a51678aba19a914911433"
     depends_on arch: :arm64
 
-    version "1.71.1"
+    version "1.71.2"
 
     def install
         bin.install "rustcode-macos-aarch64" => "rustcode"
